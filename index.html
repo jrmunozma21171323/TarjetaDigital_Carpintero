@@ -4,36 +4,54 @@
 <title>Ricardo Munoz - Carpintero Experto</title>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;800&family=Playfair+Display:wght@900&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}body{font-family:Outfit,sans-serif;background:#e9e3d9}
-.card{max-width:420px;margin:0 auto;height:100dvh;background:#fdfaf5;position:relative;overflow:hidden}
-@media(min-width:768px){.card{max-width:900px;height:640px;margin-top:20px;border-radius:24px}}
-.pages{display:flex;width:200%;height:100%;transition:.5s}.page{width:50%;height:100%;display:flex}
-.p1-left{width:60%;padding:20px 14px;display:flex;flex-direction:column;justify-content:space-between;background:repeating-linear-gradient(15deg,#fdfaf5 0 180px,#f3ede0 181px,#fdfaf5 260px)}
-.p1-right{width:40%;background:#111}.p1-right img{width:100%;height:100%;object-fit:cover;object-position:top}
-.name{font-family:'Playfair Display',serif;font-size:32px;line-height:.95}.name span{color:#b78a3f}
-.badge{background:#111;color:#d4af37;padding:8px;text-align:center;font-weight:800;letter-spacing:1px;margin:12px 0;border-radius:6px}
-.slogan{border-left:3px solid #b78a3f;padding-left:10px;color:#5b4a33}
-.btn{display:block;background:#1e7a3b;color:#fff;text-align:center;padding:12px;border-radius:100px;text-decoration:none;font-weight:700;margin-top:12px}
-.qr{width:84px;height:84px;margin-top:10px;border:4px solid #fff;box-shadow:0 2px 10px rgba(0,0,0,.15)}
-.p2{flex-direction:column;padding:16px 12px 50px;background:#fdfaf5;overflow-y:auto}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
-.svc{position:relative;height:110px;border-radius:14px;overflow:hidden}.svc img{width:100%;height:100%;object-fit:cover}
-.svc span{position:absolute;left:0;right:0;bottom:0;padding:18px 8px 8px;color:#fff;font-weight:700;font-size:13px;background:linear-gradient(transparent,rgba(0,0,0,.8))}
-.nav{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);background:#fff;padding:6px 14px;border-radius:100px;display:flex;gap:8px;box-shadow:0 4px 15px rgba(0,0,0,.2)}
-.dot{width:28px;height:6px;border:0;border-radius:10px;background:#ccc}.dot.on{background:#111}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Outfit,sans-serif;background:#e9e3d9;display:flex;align-items:center;justify-content:center;min-height:100dvh}
+.card{width:100%;max-width:420px;height:100dvh;background:#fdfaf5;position:relative;overflow:hidden}
+@media(min-width:768px){.card{max-width:920px;height:600px;border-radius:24px;box-shadow:0 20px 50px rgba(0,0,0,.25)}}
+.pages{display:flex;width:200%;height:100%;transition:.5s ease}
+.page{width:50%;height:100%;display:flex;flex-shrink:0}
+.p1-left{width:60%;padding:22px 16px;display:flex;flex-direction:column;justify-content:center;gap:18px;background:repeating-linear-gradient(15deg,#fdfaf5 0 170px,#f1e9d8 171px,#fdfaf5 250px)}
+.p1-right{width:40%;background:#111}
+.p1-right img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+.kicker{font-size:11px;letter-spacing:3px;opacity:.6;font-weight:700}
+.name{font-family:'Playfair Display',serif;font-size:clamp(28px,6vw,42px);line-height:.95}
+.name span{color:#b78a3f}
+.badge{background:#111;color:#d4af37;padding:10px;text-align:center;font-weight:800;letter-spacing:1.5px;border-radius:6px;font-size:15px}
+.slogan{border-left:3px solid #b78a3f;padding-left:10px;color:#5b4a33;font-size:15px;line-height:1.3}
+.info{font-size:14px;line-height:1.45}
+.row{display:flex;gap:14px;align-items:center}
+.qr{width:78px;height:78px;border:4px solid #fff;box-shadow:0 2px 10px rgba(0,0,0,.15);background:#fff}
+.btn{display:block;background:#1e7a3b;color:#fff;text-align:center;padding:13px;border-radius:100px;text-decoration:none;font-weight:800}
+.p2{flex-direction:column;padding:18px 14px 18px;background:#fdfaf5;overflow-y:auto}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:12px 0}
+.svc{position:relative;height:118px;border-radius:14px;overflow:hidden;background:#222}
+.svc img{width:100%;height:100%;object-fit:cover;display:block}
+.svc span{position:absolute;left:0;right:0;bottom:0;padding:22px 9px 9px;color:#fff;font-weight:700;font-size:13px;background:linear-gradient(transparent,rgba(0,0,0,.85))}
+.nav{position:absolute;bottom:12px;right:14px;background:rgba(255,255,255,.95);padding:7px 12px;border-radius:100px;display:flex;gap:8px;box-shadow:0 4px 15px rgba(0,0,0,.2);z-index:5}
+.dot{width:28px;height:6px;border:0;border-radius:10px;background:#ccc;cursor:pointer}
+.dot.on{background:#111}
 </style></head><body>
-<div class="card"><div class="pages" id="pages">
-<div class="page"><div class="p1-left"><div>
-<div style="font-size:11px;letter-spacing:3px;opacity:.6;font-weight:700">CARPINTERIA - JAMUNDI</div>
+<div class="card">
+<div class="pages" id="pages">
+<div class="page">
+<div class="p1-left">
+<div>
+<div class="kicker">CARPINTERIA - JAMUNDI</div>
 <div class="name">RICARDO<br><span>MUNOZ</span></div>
 <div class="badge">CARPINTERO EXPERTO</div>
-<div class="slogan">Madera bien hecha,<br>hogar que perdura.</div></div>
-<div><b>WhatsApp 316 210 0289</b><br>Carrera 7 #20-63<br>Jamundi - Valle<br>
+<div class="slogan">Madera bien hecha,<br>hogar que perdura.</div>
+</div>
+<div class="row">
 <img class="qr" src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=https://wa.me/573162100289">
-<div style="font-size:11px">Escanea y hablemos</div>
-<a class="btn" href="https://wa.me/573162100289">Contactame por WhatsApp</a></div></div>
-<div class="p1-right"><img src="ricardo.jpg"></div></div>
-<div class="page p2"><h2 style="font-family:'Playfair Display'">Nuestros Servicios</h2>
+<div class="info"><b>WhatsApp 316 210 0289</b><br>Carrera 7 #20-63<br>Jamundi - Valle<br><small>Escanea y hablemos</small></div>
+</div>
+<a class="btn" href="https://wa.me/573162100289?text=Hola%20Ricardo,%20quiero%20cotizar">Contactame por WhatsApp</a>
+</div>
+<div class="p1-right"><img src="ricardo.jpg" alt="Ricardo Munoz Carpintero"></div>
+</div>
+<div class="page p2">
+<div class="kicker">LO QUE HACEMOS</div>
+<h2 style="font-family:'Playfair Display',serif;font-size:28px">Nuestros Servicios</h2>
 <div class="grid">
 <div class="svc"><img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=500"><span>Cocinas Integrales</span></div>
 <div class="svc"><img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=500"><span>Closets a Medida</span></div>
@@ -41,11 +59,14 @@
 <div class="svc"><img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?w=500"><span>Salas de Entretenimiento</span></div>
 <div class="svc"><img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?w=500"><span>Muebles de Bano</span></div>
 <div class="svc"><img src="https://images.unsplash.com/photo-1581539250439-c96689b516dd?w=500"><span>Restauracion de Muebles</span></div>
-</div><a class="btn" href="https://wa.me/573162100289">Cotizar Ahora</a></div>
+</div>
+<a class="btn" href="https://wa.me/573162100289?text=Hola%20Ricardo,%20quiero%20cotizar">Cotizar Ahora</a>
+</div>
 </div>
 <div class="nav"><button class="dot on" id="d0" onclick="go(0)"></button><button class="dot" id="d1" onclick="go(1)"></button></div>
 </div>
 <script>
-function go(n){pages.style.transform='translateX(-'+n*50+'%)';d0.classList.toggle('on',n==0);d1.classList.toggle('on',n==1)}
-let x=0;addEventListener('touchstart',e=>x=e.touches[0].clientX);addEventListener('touchend',e=>{let d=e.changedTouches[0].clientX-x;if(Math.abs(d)>40)go(d<0?1:0)})
-</script></body></html>
+function go(n){document.getElementById('pages').style.transform='translateX(-'+(n*50)+'%)';document.getElementById('d0').classList.toggle('on',n==0);document.getElementById('d1').classList.toggle('on',n==1)}
+let x=0;addEventListener('touchstart',e=>x=e.touches[0].clientX,{passive:true});addEventListener('touchend',e=>{let d=e.changedTouches[0].clientX-x;if(Math.abs(d)>40)go(d<0?1:0)},{passive:true})
+</script>
+</body></html>
